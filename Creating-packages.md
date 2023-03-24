@@ -6,7 +6,7 @@ An .arcpkg file holds data that can be imported into mobile ArcCreate clients. N
 
 Currently the PC editor can only export packages containing a single level, but you can manually create custom packages that contains multiple levels, or level packs. This guide explains how you can manually package your data to do just that.
 
-- Assets: anything that can be imported into ArcCreate mobile client. This currently includes levels, and level packs.
+> Note: "Asset" refers to anything that can be imported into ArcCreate mobile client. This currently includes levels, and level packs
 
 ***2. Anatomy of an .arcpkg***
 
