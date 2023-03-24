@@ -63,7 +63,9 @@ Here's what the content of the file looks like
 - `type`: The type of the asset. Refer to the following sections for more details.
 
 ***4. All asset types***
+
 **4.1. `level`**
+
 Contains data for a single level.
 
 *Settings file format*: The same as .arcproj.
@@ -86,6 +88,7 @@ Example of a level asset folder:
 ```
 
 **4.2. `pack`**
+
 Contains data for a level pack. A level pack is essentially a way to group your levels up into a single list. Players can select your pack and see only the levels that are included in the pack.
 
 *Settings file*: a YAML file with the following format:
