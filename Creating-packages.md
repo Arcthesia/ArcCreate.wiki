@@ -46,7 +46,7 @@ Here's what the content of the file looks like
   identifier: yourNameHere.levelPack
   settingsFile: pack.yml
   version: 0
-  type: level
+  type: pack
  ```
  
  As you can see, it's a list of 3 items, each with the same 5 fields.
