@@ -1,4 +1,8 @@
-This is a tutorial on how to work with .arcpkg files
+This is a tutorial on manually creating .arcpkg files for importing into mobile clients.
+
+If you want to export `.arcpkg` manually through ArcCreate editor, see [Exporting packages](Export-packages)
+
+For importing packages into ArcCreate player, see [Importing packages](Importing-packages)
 
 ***1. What's an .arcpkg?***
 
