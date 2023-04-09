@@ -119,7 +119,7 @@ Notes within a timing group with `noinput` will not contribute to the total note
 >
 > Example: `timinggroup(anglex=45.00)`
 
-Normally, a note's trajectory is auml straight line along the Z axis. Use this timing group to rotate this line along the x axis, or in other words, rotate it up or down. The note's position at the judgement plane (the `z=0 plane`) stays unchanged. The angle value is measured in degrees.
+Normally, a note's trajectory is a straight line along the Z axis. Use this timing group to rotate this line along the x axis, or in other words, rotate it up or down. The note's position at the judgement plane (the `z=0 plane`) stays unchanged. The angle value is measured in degrees.
 
 **3.7. `angley`**
 > Rotates the note's trajectory along the Y axis.
