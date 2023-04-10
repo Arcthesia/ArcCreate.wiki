@@ -18,7 +18,7 @@ You can help improving this wiki by submitting changes.
 **Editor**
 - [Timing groups](Timing-groups)
 - [Keybinds](Keybinds)
-- ~~Grid settings~~
+- [Grid settings](Grid-settings)
 - ~~Exporting packages~~
 - ~~Video rendering~~
 
