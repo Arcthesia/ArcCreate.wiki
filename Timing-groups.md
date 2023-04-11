@@ -104,26 +104,54 @@ Notes within a timing group with `noinput` will not contribute to the total note
 >
 > Example: `timinggroup(noclip)`
 
-**3.4. `light`**
+**3.4. `noheightindicator`**
+> Disable rendering vertical beam of arc notes.
+>
+> Example: `timinggroup(noheightindicator)`
+
+**3.5. `nohead`**
+> Disable rendering head segment of arc and trace notes.
+>
+> Example: `timinggroup(nohead)`
+
+**3.6. `noarccap`**
+> Disable rendering approach indicator diamond of arc notes.
+>
+> Example: `timinggroup(noarccap)`
+
+**3.7. `noshadow`**
+> Disable rendering arc and trace notes' shadow.
+>
+> Example: `timinggroup(noshadow)`
+
+**3.8. `light`**
 > Forces note skin to be light side.
 >
 > Example: `timinggroup(light)`
 
-**3.5. `conflict`**
+**3.9. `conflict`**
 > Forces note skin to be conflict side.
 >
 > Example: `timinggroup(conflict)`
 
-**3.6. `anglex`**
-> Rotates the note's trajectory along the X axis.
+**3.10. `anglex`**
+> Rotates the note's trajectory along the X axis. Default value is 0.
 >
 > Example: `timinggroup(anglex=45.00)`
 
 Normally, a note's trajectory is a straight line along the Z axis. Use this timing group to rotate this line along the x axis, or in other words, rotate it up or down. The note's position at the judgement plane (the `z=0 plane`) stays unchanged. The angle value is measured in degrees.
 
-**3.7. `angley`**
-> Rotates the note's trajectory along the Y axis.
+**3.11. `angley`**
+> Rotates the note's trajectory along the Y axis. Default value is 0.
 >
 > Example: `timinggroup(angley=45.00)`
 
 Normally, a note's trajectory is a straight line along the Z axis. Use this timing group to rotate this line along the y axis, or in other words, rotate it left or right. The note's position at the judgement plane (the `z=0 plane`) stays unchanged. The angle value is measured in degrees. 
+
+
+**3.12. `arcresolution`**
+> Increases segment density of arc notes. Default value is 1.
+>
+> Example: `timinggroup(arcresolution=2)`
+
+This change is purely aesthetic and does not affect judgement. Increasing this value will also increase objects count which might lower performance.
