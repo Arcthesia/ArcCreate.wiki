@@ -19,10 +19,7 @@ You can help improving this wiki by submitting changes.
 - [Timing groups](Timing-groups)
 - [Keybinds](Keybinds)
 - [Grid settings](Grid-settings)
-- ~~Exporting packages~~
-- ~~Video rendering~~
 
 **Scripting**
 - ~~Scenecontrol~~
-- ~~Macro~~
-- ~~Common~~
+- [Macro](Macro)

@@ -124,34 +124,99 @@ Notes within a timing group with `noinput` will not contribute to the total note
 >
 > Example: `timinggroup(noshadow)`
 
-**3.8. `light`**
+**3.8. `noconnection`**
+> Disable rendering connection lines between taps and arctaps of the same timing.
+>
+> Example: `timinggroup(noconnection)`
+
+**3.9. `fadingholds`**
+> Configure hold notes to gradually fade out when missed instead of instantly turning transparent.
+>
+> Example: `timinggroup(fadingholds)`
+
+**3.10. `ignoremirror`**
+> Force notes in timing group to not be mirrored even when the chart is played with mirror modifier.
+>
+> Example: `timinggroup(ignoremirror)`
+
+**3.11. `light`**
 > Forces note skin to be light side.
 >
 > Example: `timinggroup(light)`
 
-**3.9. `conflict`**
+**3.12. `conflict`**
 > Forces note skin to be conflict side.
 >
 > Example: `timinggroup(conflict)`
 
-**3.10. `anglex`**
+**3.13. `anglex`**
 > Rotates the note's trajectory along the X axis. Default value is 0.
 >
 > Example: `timinggroup(anglex=45.00)`
 
 Normally, a note's trajectory is a straight line along the Z axis. Use this timing group to rotate this line along the x axis, or in other words, rotate it up or down. The note's position at the judgement plane (the `z=0 plane`) stays unchanged. The angle value is measured in degrees.
 
-**3.11. `angley`**
+**3.14. `angley`**
 > Rotates the note's trajectory along the Y axis. Default value is 0.
 >
 > Example: `timinggroup(angley=45.00)`
 
 Normally, a note's trajectory is a straight line along the Z axis. Use this timing group to rotate this line along the y axis, or in other words, rotate it left or right. The note's position at the judgement plane (the `z=0 plane`) stays unchanged. The angle value is measured in degrees. 
 
-
-**3.12. `arcresolution`**
+**3.15. `arcresolution`**
 > Increases segment density of arc notes. Default value is 1.
 >
 > Example: `timinggroup(arcresolution=2)`
 
 This change is purely aesthetic and does not affect judgement. Increasing this value will also increase objects count which might lower performance.
+
+**3.16. `judgesizex`**
+> Changes the horizontal judgement hitbox size of notes in this timing group. Default value is 1.
+>
+> Example: `timinggroup(judgesizex=2)`
+
+**3.17. `judgesizey`**
+> Changes the vertical judgement hitbox size of notes in this timing group. Default value is 1.
+>
+> Example: `timinggroup(judgesizey=2)`
+
+**3.18. `judgeoffsetx`**
+> Offsets the judgement hitbox location on the horizontal axis of notes in this timing group. Default value is 0.
+>
+> Example: `timinggroup(judgeoffsetx=100)`
+
+**3.19. `judgeoffsety`**
+> Offsets the judgement hitbox location on the vertical axis of notes in this timing group. Default value is 0.
+>
+> Example: `timinggroup(judgeoffsety=100)`
+
+**3.20. `judgeoffsetz`**
+> Offsets the judgement hitbox location on the depth axis of notes in this timing group. Default value is 0.
+>
+> Example: `timinggroup(judgeoffsetz=100)`
+
+***4. Judgement remaps***
+
+A special set of timing group properties allows charters to override judgement results (max, perfect, good, miss) to a different result.
+> - For example, you can emulate mine notes in games such as Beat Saber so that hitting the note perfectly on time results in a miss, while not hitting at all results in a max judgement.
+> - Or you can create a timing group where taps note only give max or miss and doesn't give good judgement at all.
+
+The properties syntax is as follow: `[from_result_type]=[to_result_type]`
+> - Example: `timinggroup(max=miss,miss=max)` will turn miss judgements to max, and vice versa.
+> - Example: `timinggroup(perfect=max,good=max)` will turn perfect and good judgements to max.
+
+The effect is that all judgement result that matches `[from_result_type]` will instead be overriden by the judgement result specified by `[to_result_type]`.
+
+The list of valid judgement results is as follow:
+| Name | Description |
+|-|-|
+| `max` | Max judgements |
+| `perfect` | Perfect early or perfect late judgements |
+| `perfectearly` | Perfect early judgements |
+| `perfectlate` | Perfect late judgements |
+| `good` | Good early or good late judgements |
+| `goodearly` | Good early judgements |
+| `goodlate` | Good late judgements |
+| `miss` | Miss early or miss late judgements |
+| `missearly` | Miss early judgements |
+| `misslate` | Miss late judgements |

@@ -109,6 +109,30 @@ levelIdentifiers:
 
 *Folder structure*: Contains the settings file and the image file used as the pack cover.
 
+**4.3. `character`**
+
+Contains data for a character. A character currently only represents a still image that appears on the result screen.
+
+*Settings file*: a YAML file with the following format:
+```yml
+name:
+  default: Default character name
+  ja-jp: Character name in japanese
+  ...
+imagePath: characterImage.png
+iconPath: iconImage.png
+x: 0
+y: 0
+scale: 1
+```
+
+- `name`: Describes the name of the character in different languages. `default` is used if the user's selected language is not included in this property. Otherwise, the name matching the selected language code is used. See [https://github.com/Arcthesia/ArcCreate/blob/master/Assets/StreamingAssets/locale_list.yml](this file) for the list of languages available in ArcCreate.
+- `imagePath`: The path to the full image of the character. There are no restriction on file size or aspect ratio, ArcCreate will resize it automatically.
+- `iconPath`: The path to the icon image of the character. Currently unused. A square image with transparent background is recommended.
+- `x`: Horizontally offsets the location of the character image in the result screen.
+- `y`: Vertically offsets the location of the character image in the result screen.
+- `scale`: Scales the character image in the result screen up or down.
+
 ***5. Packaging your .arcpkg***
 After creating all necessary files and writing all the necessary settings, it's time to create the final package.
 

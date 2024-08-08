@@ -10,10 +10,7 @@
 - [Timing groups](Timing-groups)
 - [Keybinds](Keybinds)
 - [Grid settings](Grid-settings)
-- ~~Exporting packages~~
-- ~~Video rendering~~
 
 **Scripting**
 - ~~Scenecontrol~~
-- ~~Macro~~
-- ~~Common~~
+- [Macro](Macro)
